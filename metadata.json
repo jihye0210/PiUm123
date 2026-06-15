@@ -1,0 +1,6 @@
+{
+  "name": "발표 계획서 도우미 피움이",
+  "description": "초등학교 5학년 실과 교과 연계 - 발표 자료 제작을 위한 주제 선정부터 슬라이드 구성 팁까지 계획서 작성을 돕는 친밀한 AI 학습 도우미 피움이입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
